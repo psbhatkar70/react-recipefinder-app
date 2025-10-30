@@ -1,0 +1,20 @@
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 30px;
+}
+
+.btn{
+    margin-left: 10px;
+}
+
+.text{
+    width: 200px;
+    height: 33px;
+}
+
+.top{
+    display: flex;
+    flex-direction: column;
+}
