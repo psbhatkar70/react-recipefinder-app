@@ -130,7 +130,7 @@ function RecipeOfTheDay() {
     <>
       <style>{styles}</style>
       <div className="rotd-container">
-        <Link to={`/meal/${recipe.idMeal}`} className="rotd-link">
+        <Link to={`/meals/${recipe.idMeal}`} className="rotd-link">
           
           <img src={recipe.strMealThumb} alt={recipe.strMeal} className="rotd-image" />
           <div className="rotd-content">
